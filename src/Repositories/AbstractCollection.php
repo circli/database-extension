@@ -106,6 +106,8 @@ abstract class AbstractCollection implements \IteratorAggregate, \ArrayAccess, \
 	/**
 	 * @phpstan-assert-if-true T $this->first()
 	 * @phpstan-assert-if-true T $this->last()
+	 * @phpstan-assert-if-false null $this->first()
+	 * @phpstan-assert-if-false null $this->last()
 	 */
 	public function count(): int
 	{
@@ -125,6 +127,8 @@ abstract class AbstractCollection implements \IteratorAggregate, \ArrayAccess, \
 	/**
 	 * @phpstan-assert-if-true null $this->first()
 	 * @phpstan-assert-if-true null $this->last()
+	 * @phpstan-assert-if-false T $this->first()
+	 * @phpstan-assert-if-false T $this->last()
 	 */
 	public function isEmpty(): bool
 	{
